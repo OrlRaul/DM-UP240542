@@ -1,11 +1,157 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Mi Página Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: #7f8c8d;
+            font-weight: 300;
+        }
+
+        .content {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            color: #34495e;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #3498db;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: #3498db;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            border-left: 5px solid #3498db;
+            transition: all 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #e74c3c;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: rgba(255,255,255,0.9);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.8rem; }
+            .content { padding: 20px; }
+            .container { padding: 10px; }
+        }
+    </style>
 </head>
 <body>
-    
+    <div class="container">
+        <header>
+            <h1>Mi Página Web</h1>
+            <p class="subtitle">Aquí puedes poner tu subtítulo</p>
+        </header>
+
+        <div class="content">
+            <div class="section">
+                <h2>Sección 1</h2>
+                <p>Escribe aquí tu primer párrafo. Puedes agregar todo el texto que quieras. Esta página es completamente editable y responsive.</p>
+                <div class="highlight">
+                    <p><strong>¡Ejemplo de texto destacado!</strong> Puedes cambiar este contenido fácilmente.</p>
+                </div>
+                <p>Agrega más párrafos según necesites. El diseño se adapta automáticamente.</p>
+            </div>
+
+            <div class="section">
+                <h2>Sección 2</h2>
+                <p>Aquí va tu segundo bloque de contenido. Solo cambia el texto entre las etiquetas &lt;p&gt; y &lt;h2&gt;.</p>
+                <p>La página tiene diseño moderno con gradientes, sombras suaves y efectos hover. Funciona perfectamente en móviles y escritorio.</p>
+            </div>
+
+            <div class="section">
+                <h2>Sección 3</h2>
+                <p>Última sección. Puedes agregar cuantas secciones quieras copiando y pegando el bloque .section.</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 - Página web estática personalizable</p>
+        </footer>
+    </div>
 </body>
 </html>
